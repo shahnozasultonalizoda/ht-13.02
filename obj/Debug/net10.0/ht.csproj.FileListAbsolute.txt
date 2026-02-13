@@ -1,0 +1,14 @@
+C:\Users\Dell\Desktop\ht\bin\Debug\net10.0\ht.exe
+C:\Users\Dell\Desktop\ht\bin\Debug\net10.0\ht.deps.json
+C:\Users\Dell\Desktop\ht\bin\Debug\net10.0\ht.runtimeconfig.json
+C:\Users\Dell\Desktop\ht\bin\Debug\net10.0\ht.dll
+C:\Users\Dell\Desktop\ht\bin\Debug\net10.0\ht.pdb
+C:\Users\Dell\Desktop\ht\obj\Debug\net10.0\ht.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\Desktop\ht\obj\Debug\net10.0\ht.AssemblyInfoInputs.cache
+C:\Users\Dell\Desktop\ht\obj\Debug\net10.0\ht.AssemblyInfo.cs
+C:\Users\Dell\Desktop\ht\obj\Debug\net10.0\ht.csproj.CoreCompileInputs.cache
+C:\Users\Dell\Desktop\ht\obj\Debug\net10.0\ht.dll
+C:\Users\Dell\Desktop\ht\obj\Debug\net10.0\refint\ht.dll
+C:\Users\Dell\Desktop\ht\obj\Debug\net10.0\ht.pdb
+C:\Users\Dell\Desktop\ht\obj\Debug\net10.0\ht.genruntimeconfig.cache
+C:\Users\Dell\Desktop\ht\obj\Debug\net10.0\ref\ht.dll
